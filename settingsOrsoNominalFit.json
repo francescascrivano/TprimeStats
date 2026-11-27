@@ -6,7 +6,7 @@
                         "2022EE"        : "",
                         "2023"          : "/eos/user/o/oiorio/tDM/MergedSyst/plots/",
                         "2023postBPix"  : "",
-                        "2024"          :  "/eos/user/f/fscrivan/tDM/postselector_results/2024/plots_new/plots"
+                        "2024"          :  "/eos/user/f/fscrivan/tDM/postselector_results/2024/plots_2top_phi/noTrotaSF/plots"
                         },
                         
     "dc-folder"     : {
@@ -59,13 +59,12 @@
     
                             
     "categories": [
-        ["SRTopRes0fjets_tight_lepVeto", 1],
-        ["SRTopMix0fjets_tight_lepVeto", 1],
-        ["SRTopMer0fjets_tight_lepVeto", 1],
-        ["SRTopResatleast1fjets_tight_lepVeto", 1],
-        ["SRTopMixatleast1fjets_tight_lepVeto", 1],
-        ["SRTopMeratleast1fjets_tight_lepVeto", 1],
-
+        ["SRTop0fjetsResXT_tight_lepVeto", 1],
+        ["SRTop0fjetsMixXT_tight_lepVeto", 1],
+        ["SRTop0fjetsMerXT_tight_lepVeto", 1],
+        ["SRTopatleast1fjetsResXT_tight_lepVeto", 1],
+        ["SRTopatleast1fjetsMixXT_tight_lepVeto", 1],
+        ["SRTopatleast1fjetsMerXT_tight_lepVeto", 1],
         ["SRTop0fjetsResLoose_tight_lepVeto", 1],
         ["SRTop0fjetsMixLoose_tight_lepVeto", 1],
         ["SRTop0fjetsMerLoose_tight_lepVeto", 1],

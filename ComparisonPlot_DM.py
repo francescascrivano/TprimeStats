@@ -18,7 +18,7 @@ with open(opt.jsonInput) as file:
     jsoninput   = json.load(file)
 
 def read_txt(era, region):
-    suffix = f"{region}_zerosFixed"
+    suffix = f"{region}_symmetrized_zerosFixed"
     outputFolderPath = f"{jsoninput['dc-folder'][era].rstrip('/')}/{region}"
     df = pd.read_csv(f"{outputFolderPath}/expectedLimits_{suffix}.txt")
     return df

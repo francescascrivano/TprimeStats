@@ -112,16 +112,8 @@ if("TBDM" in finalmodel):
         array('d', theory_cross_sections),
     )
     #exprun2                 = ROOT.TGraph(len(masses_observedFullRun2), array('d',masses_observedFullRun2),  array('d',y_expectedFullRun2))
-    
-    #print(finalmodel)
-if("TprimeToTZNW" in finalmodel):
-    masses_observedFullRun2 = [0.7,     0.8,     0.9,     1.0,      1.1,     1.2,     1.3,     1.4,     1.5,     1.6,      1.7,      1.8]
-    xrun2=masses_observedFullRun2
-    y_expectedFullRun2      = [0.36602, 0.17070, 0.10685, 0.07576,  0.05272, 0.03193, 0.02376, 0.01967, 0.01859, 0.016390, 0.013720, 0.012710 ]
-    y_observedFullRun2      = [0.21201, 0.09651, 0.07699, 0.07321,  0.06227, 0.04283, 0.04972, 0.04938, 0.03669, 0.022630, 0.018300, 0.015040 ]
-    exprun2 = ROOT.TGraph(len(xrun2), array('d',xrun2), array('d',y_expectedFullRun2) )
-    obsrun2 = ROOT.TGraph(len(xrun2), array('d',xrun2), array('d',y_observedFullRun2) )
-    #    thrun2                 = th
+
+#print(finalmodel)
 
 # Styling
 # CMS.SetExtraText("Preliminary")
@@ -137,9 +129,7 @@ signal_y_max = max(np.array(y_central) + np.array(y2_up)) * 10 # log scale: leav
 if("TBDM" in finalmodel):
     y_str = "#sigma (pp#rightarrow t #varphi) [pb]"
     canv = CMS.cmsCanvas(canv_name, min(x)-0.05,max(x)+0.05,signal_y_min,signal_y_max,"#varphi mass [TeV]",y_str,square=True,extraSpace=0.05,iPos=iPos)
-if("Tprime" in finalmodel):
-    y_str = "#sigma(pp#rightarrowTbq) #times BR(T#rightarrowtZ) [pb]"
-    canv = CMS.cmsCanvas(canv_name, min(x)-0.05,max(x)+0.05,signal_y_min,signal_y_max,"T' mass [TeV]",y_str,square=True,extraSpace=0.05,iPos=iPos)
+
 
 CMS.cmsDraw(ge2, "3L", fcolor = ROOT.TColor.GetColor("#F5BB54"))
 CMS.cmsDraw(ge, "3", fcolor = ROOT.TColor.GetColor("#607641"))
@@ -151,11 +141,11 @@ CMS.cmsDraw(th, "L", lcolor = ROOT.TColor.GetColor("#bd1f01"), lwidth=2)
 
 canv.SetLogy()
 leg = CMS.cmsLeg(0.50, 0.60, 0.94, 0.90, textSize=0.026)
-if "TprimeToTZNW" in finalmodel:
-    leg.AddEntry(exprun2, "expected Full Run 2", "L")
+
 leg.AddEntry(ge, "68% expected","F")
 leg.AddEntry(ge2, "95% expected","F")
-leg.AddEntry(th, "#sigma(NLO), Singlet T, #Gamma/m_{T}<0.01","L")
+if("TBDM" in finalmodel):
+    leg.AddEntry(th, f"#sigma teorica ({finalmodel})", "L")
 #leg.AddEntry(obsrun2, "observed Full Run 2","L")
 #leg.AddEntry(exprun2, "expected Full Run 2","L")
 CMS.CMS_lumi(canv, iPos)

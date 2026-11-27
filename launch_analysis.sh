@@ -40,6 +40,10 @@
 #python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPlooseNotTight_loose_lepVeto -s TOPlooseNotTight_loose_lepVeto_zerosFixed -m i
 #python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPlooseNotTight_tight_lepVeto -s TOPlooseNotTight_tight_lepVeto_zerosFixed -m dlp
 
-#python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_TNotXT_LNotT_tight_lepVeto -s TOPXT_TNotXT_LNotT_tight_lepVeto_zerosFixed -m dlp
-#python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_TNotXT_tight_lepVeto -s TOPXT_TNotXT_tight_lepVet_zerosfixed -m dlp
-python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPT_LNotT_tight_lepVeto_old -s TOPT_LNotT_tight_lepVeto_old_zerosFixed_zerosFixed -m dlp
+
+#fareimpact
+#python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_TNotXT_LNotT_tight_lepVeto -s TOPXT_TNotXT_LNotT_tight_lepVeto_zerosFixed -m i
+#python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_TNotXT_tight_lepVeto -s TOPXT_TNotXT_tight_lepVeto_zerosFixed -m i
+#python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_LNotT_tight_lepVeto -s TOPXT_LNotT_tight_lepVeto_zerosFixed -m i
+python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_LNotT_tight_lepVeto_phi -s TOPXT_LNotT_tight_lepVeto_phi -m c
+#python3 perform-statistical-analysis.py -j settingsOrsoNominalFit.json -e 2024 --folder TOPXT_TNotXT_tight_lepVeto -s TOPXT_TNotXT_tight_lepVeto_symmetrized_zerosFixed -m dlp
